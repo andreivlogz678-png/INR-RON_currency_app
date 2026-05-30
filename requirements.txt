@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+pandas
+numpy
+statsmodels
+plotly
+fastapi
+uvicorn
+streamlit
